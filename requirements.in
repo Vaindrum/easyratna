@@ -1,0 +1,9 @@
+# Direct dependency ranges; regenerate requirements.txt after reviewing updates.
+Django==5.2.20
+dj-database-url>=2.3,<3
+psycopg[binary]>=3.2,<4
+Pillow>=11,<13
+django-storages[s3]>=1.14,<2
+boto3>=1.35,<2
+whitenoise>=6.9,<7
+gunicorn>=23,<24

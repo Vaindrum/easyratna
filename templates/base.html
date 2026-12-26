@@ -1,0 +1,20 @@
+{% load static %}
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#4d153b">
+  <title>{% block title %}Easy Ratna{% endblock %}</title>
+  <meta name="description" content="Crystals, puja samagri and spiritual essentials from Easy Ratna.">
+  <link rel="stylesheet" href="{% static 'src/css/site.css' %}">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="{% url 'storefront:home' %}" aria-label="Easy Ratna home">Easy Ratna</a>
+    <a class="contact-link" href="tel:+919560988898">Call or WhatsApp: +91 95609 88898</a>
+  </header>
+  <main>{% block content %}{% endblock %}</main>
+  <footer class="site-footer">Crystals · Puja samagri · Spiritual essentials</footer>
+</body>
+</html>
